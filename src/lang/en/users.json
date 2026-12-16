@@ -10,8 +10,6 @@
     "delete": "Delete",
     "webdav_read": "WebDAV read",
     "webdav_manage": "WebDAV manage",
-    "ftp_read": "FTP read",
-    "ftp_manage": "FTP manage",
     "read_archives": "Read archives",
     "decompress": "Decompress",
     "share": "Share",

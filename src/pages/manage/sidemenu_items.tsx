@@ -12,7 +12,6 @@ import {
   BsCloudUploadFill,
   BsSearch,
   BsBucket,
-  BsHddNetwork,
   BsArrowLeftRight,
 } from "solid-icons/bs"
 import { FiLogIn } from "solid-icons/fi"
@@ -91,12 +90,6 @@ export const side_menu_items: SideMenuItem[] = [
         to: "/@manage/settings/s3",
         backend: ["go"],
         component: lazy(() => import("./settings/S3")),
-      },
-      {
-        title: "manage.sidemenu.ftp",
-        icon: BsHddNetwork,
-        to: "/@manage/settings/ftp",
-        component: () => <CommonSettings group={Group.FTP} />,
       },
       {
         title: "manage.sidemenu.traffic",

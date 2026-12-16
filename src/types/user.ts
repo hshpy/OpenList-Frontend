@@ -28,8 +28,6 @@ export const UserPermissions = [
   "delete",
   "webdav_read",
   "webdav_manage",
-  "ftp_read",
-  "ftp_manage",
   "read_archives",
   "decompress",
   "share",
